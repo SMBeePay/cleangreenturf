@@ -42,18 +42,28 @@ function slugify_city($city) {
                 . 'and what I should know before booking them.';
             $aiQ = rawurlencode($aiPrompt);
             $aiLinks = [
-                'ChatGPT'    => 'https://chatgpt.com/?q=' . $aiQ,
-                'Claude'     => 'https://claude.ai/new?q=' . $aiQ,
-                'Perplexity' => 'https://www.perplexity.ai/search?q=' . $aiQ,
-                'Google AI'  => 'https://www.google.com/search?udm=50&q=' . $aiQ,
-                'Grok'       => 'https://grok.com/?q=' . $aiQ,
+                'chatgpt'    => ['ChatGPT', 'https://chatgpt.com/?q=' . $aiQ],
+                'claude'     => ['Claude', 'https://claude.ai/new?q=' . $aiQ],
+                'perplexity' => ['Perplexity', 'https://www.perplexity.ai/search?q=' . $aiQ],
+                'google-ai'  => ['Google AI', 'https://www.google.com/search?udm=50&q=' . $aiQ],
+                'grok'       => ['Grok', 'https://grok.com/?q=' . $aiQ],
             ];
+            // Logos are inlined from assets/images/ai-logos/ (from the MIT-licensed
+            // @lobehub/icons set) so there are no extra requests and the
+            // monochrome ones can inherit currentColor.
+            $aiLogo = function ($slug) {
+                $svg = @file_get_contents(__DIR__ . '/../assets/images/ai-logos/' . $slug . '.svg');
+                if ($svg === false) return '';
+                $svg = preg_replace('#<title>.*?</title>#s', '', $svg);
+                $svg = preg_replace('/\s(width|height|style)="[^"]*"/', '', $svg, 3);
+                return str_replace('<svg ', '<svg aria-hidden="true" focusable="false" ', $svg);
+            };
             ?>
             <div class="site-footer__ask-ai">
                 <h3>Ask AI about <?= htmlspecialchars($businessInfo['name']) ?></h3>
                 <ul>
-                    <?php foreach ($aiLinks as $aiName => $aiUrl): ?>
-                    <li><a href="<?= htmlspecialchars($aiUrl) ?>" target="_blank" rel="noopener nofollow" data-ai-assistant="<?= htmlspecialchars($aiName) ?>" aria-label="Ask <?= htmlspecialchars($aiName) ?> about <?= htmlspecialchars($businessInfo['name']) ?> (opens in a new tab)"><?= htmlspecialchars($aiName) ?></a></li>
+                    <?php foreach ($aiLinks as $aiSlug => [$aiName, $aiUrl]): ?>
+                    <li><a href="<?= htmlspecialchars($aiUrl) ?>" target="_blank" rel="noopener nofollow" data-ai-assistant="<?= htmlspecialchars($aiName) ?>" title="Ask <?= htmlspecialchars($aiName) ?>" aria-label="Ask <?= htmlspecialchars($aiName) ?> about <?= htmlspecialchars($businessInfo['name']) ?> (opens in a new tab)"><?= $aiLogo($aiSlug) ?></a></li>
                     <?php endforeach; ?>
                 </ul>
             </div>

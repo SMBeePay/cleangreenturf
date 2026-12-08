@@ -2274,6 +2274,9 @@ neutral on purpose: it asks for a summary, not "tell me why they're the
 best", so the answer reads as credible. Gemini has no supported `?q=` deep
 link, so Google is covered by AI Mode (`google.com/search?udm=50&q=`).
 Links are `rel="noopener nofollow"`. Clicks fire a GA4 `ask_ai_click` event
-with an `ai_assistant` param (`assets/js/main.js`). Text pills, not brand
-logos: simple-icons no longer ships an OpenAI mark, and mixing logo and text
-would look uneven.
+with an `ai_assistant` param (`assets/js/main.js`). Owner then asked for
+logos instead of text pills: icon-only circle buttons (like the social
+icons), each with a `title` tooltip and an `aria-label`. SVGs come from the
+MIT-licensed `@lobehub/icons-static-svg` package, saved in
+`assets/images/ai-logos/` and inlined by the footer. Google AI uses the
+Gemini sparkle.

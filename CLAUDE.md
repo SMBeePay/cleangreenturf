@@ -580,6 +580,12 @@ Phase 1 (preserve) is largely built and passing local smoke tests:
   sitemap. Open items listed in `BUILD_NOTES.md` "Still open"; Phase 5
   (case studies, second-ring cities) not started.
 
+- **"Ask AI about Clean Green Turf" footer logos (Dec 8)**: five logo
+  buttons (ChatGPT, Claude, Perplexity, Google AI Mode, Grok) under the
+  footer social icons, each opening the assistant with a pre-filled,
+  neutral question about cleangreenturf.com. GA4 `ask_ai_click` event.
+  See `docs/audit-findings.md` "Ask AI about Clean Green Turf".
+
 **Not done yet:**
 - **Scheduler follow-ups**: (1) Twilio credentials added to `.env` by the
   owner — not yet verified with a real live send (see "Scheduler reminder
