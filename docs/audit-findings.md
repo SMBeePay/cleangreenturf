@@ -2262,3 +2262,18 @@ beside an `fr` column, which is invalid CSS, so browsers dropped the rule
 and the footer stacked into one column. Also tuned header spacing so the
 new "Turf Installation" nav item fits from 960px up (logo text hides
 901-1150px, phone caption hides 901-1400px).
+
+## "Ask AI about Clean Green Turf" footer links (Dec 8)
+
+Owner request, modeled on learnupon.com's footer. Added under the social
+icons in `includes/footer.php`: five pill links (ChatGPT, Claude,
+Perplexity, Google AI, Grok) that each open the assistant in a new tab with
+a pre-filled question asking it to look at cleangreenturf.com and summarize
+services, cities served, and what to know before booking. The prompt is
+neutral on purpose: it asks for a summary, not "tell me why they're the
+best", so the answer reads as credible. Gemini has no supported `?q=` deep
+link, so Google is covered by AI Mode (`google.com/search?udm=50&q=`).
+Links are `rel="noopener nofollow"`. Clicks fire a GA4 `ask_ai_click` event
+with an `ai_assistant` param (`assets/js/main.js`). Text pills, not brand
+logos: simple-icons no longer ships an OpenAI mark, and mixing logo and text
+would look uneven.

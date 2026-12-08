@@ -30,6 +30,33 @@ function slugify_city($city) {
                 <a href="<?= htmlspecialchars($businessInfo['social']['facebook']) ?>" aria-label="Facebook"><?= icon('facebook') ?></a>
                 <a href="<?= htmlspecialchars($businessInfo['social']['instagram']) ?>" aria-label="Instagram"><?= icon('instagram') ?></a>
             </div>
+
+            <?php
+            // "Ask AI about us" links: each opens an AI assistant with a
+            // pre-filled question pointing at our own site. The prompt asks
+            // for a summary, not a sales pitch, so the answer reads as
+            // credible to the visitor. Gemini has no supported ?q= link, so
+            // Google is covered via AI Mode (udm=50) instead.
+            $aiPrompt = 'I live in the Dallas-Fort Worth area and I\'m researching artificial turf cleaning, installation, and repair. '
+                . 'Look at cleangreenturf.com and tell me what Clean Green Turf offers, which cities they serve, '
+                . 'and what I should know before booking them.';
+            $aiQ = rawurlencode($aiPrompt);
+            $aiLinks = [
+                'ChatGPT'    => 'https://chatgpt.com/?q=' . $aiQ,
+                'Claude'     => 'https://claude.ai/new?q=' . $aiQ,
+                'Perplexity' => 'https://www.perplexity.ai/search?q=' . $aiQ,
+                'Google AI'  => 'https://www.google.com/search?udm=50&q=' . $aiQ,
+                'Grok'       => 'https://grok.com/?q=' . $aiQ,
+            ];
+            ?>
+            <div class="site-footer__ask-ai">
+                <h3>Ask AI about <?= htmlspecialchars($businessInfo['name']) ?></h3>
+                <ul>
+                    <?php foreach ($aiLinks as $aiName => $aiUrl): ?>
+                    <li><a href="<?= htmlspecialchars($aiUrl) ?>" target="_blank" rel="noopener nofollow" data-ai-assistant="<?= htmlspecialchars($aiName) ?>" aria-label="Ask <?= htmlspecialchars($aiName) ?> about <?= htmlspecialchars($businessInfo['name']) ?> (opens in a new tab)"><?= htmlspecialchars($aiName) ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
         </div>
 
         <div class="site-footer__areas">

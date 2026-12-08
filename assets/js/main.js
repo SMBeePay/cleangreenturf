@@ -122,7 +122,9 @@
         var a = e.target.closest ? e.target.closest('a') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('tel:') === 0) {
+        if (a.hasAttribute('data-ai-assistant')) {
+            track('ask_ai_click', { ai_assistant: a.getAttribute('data-ai-assistant'), page_path: location.pathname });
+        } else if (href.indexOf('tel:') === 0) {
             track('phone_click', { cta_location: ctaLocation(a), page_path: location.pathname });
         } else if (a.classList.contains('btn')) {
             track('cta_click', { cta_location: ctaLocation(a), link_url: href, page_path: location.pathname });
