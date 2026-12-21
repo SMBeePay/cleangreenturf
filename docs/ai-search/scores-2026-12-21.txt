@@ -1,0 +1,45 @@
+observed answers: 76
+Fairway Turf       share  27%  named 21/76 | Categ 11/30 | Probl 5/12 | Repai 0/6 | Cost 3/14 | Clean 0/6 | Brand 2/8 | chat 4/22 | perp 14/22 | gemi 0/12 | aio 1/12
+Grounds Guys       share  26%  named 20/76 | Categ 9/30 | Probl 6/12 | Repai 0/6 | Cost 2/14 | Clean 0/6 | Brand 3/8 | chat 5/22 | perp 12/22 | gemi 0/12 | aio 0/12
+DFW Turf Pros      share  24%  named 23/76 | Categ 10/30 | Probl 4/12 | Repai 3/6 | Cost 4/14 | Clean 0/6 | Brand 2/8 | chat 14/22 | perp 4/22 | gemi 1/12 | aio 2/12
+Green Forever      share  22%  named 18/76 | Categ 9/30 | Probl 4/12 | Repai 0/6 | Cost 2/14 | Clean 0/6 | Brand 3/8 | chat 0/22 | perp 10/22 | gemi 1/12 | aio 4/12
+Total Turf Works   share  22%  named 20/76 | Categ 7/30 | Probl 2/12 | Repai 5/6 | Cost 0/14 | Clean 3/6 | Brand 3/8 | chat 2/22 | perp 12/22 | gemi 1/12 | aio 2/12
+Texas Tuff         share  21%  named 16/76 | Categ 8/30 | Probl 4/12 | Repai 2/6 | Cost 1/14 | Clean 0/6 | Brand 1/8 | chat 2/22 | perp 12/22 | gemi 0/12 | aio 1/12
+WinterGreen        share  19%  named 19/76 | Categ 11/30 | Probl 2/12 | Repai 1/6 | Cost 0/14 | Clean 2/6 | Brand 3/8 | chat 2/22 | perp 8/22 | gemi 6/12 | aio 0/12
+Clean Green Turf   share  17%  named 18/76 | Categ 1/30 | Probl 1/12 | Repai 3/6 | Cost 3/14 | Clean 4/6 | Brand 6/8 | chat 9/22 | perp 0/22 | gemi 2/12 | aio 1/12
+Big Bully Turf     share  16%  named 13/76 | Categ 6/30 | Probl 7/12 | Repai 0/6 | Cost 0/14 | Clean 0/6 | Brand 0/8 | chat 2/22 | perp 10/22 | gemi 1/12 | aio 0/12
+TurfRocks          share  15%  named 13/76 | Categ 9/30 | Probl 2/12 | Repai 1/6 | Cost 0/14 | Clean 0/6 | Brand 1/8 | chat 8/22 | perp 2/22 | gemi 0/12 | aio 2/12
+Fletcher Outdoor   share  13%  named 10/76 | Categ 7/30 | Probl 1/12 | Repai 0/6 | Cost 2/14 | Clean 0/6 | Brand 0/8 | chat 8/22 | perp 0/22 | gemi 0/12 | aio 2/12
+Lone Star Turf     share  12%  named 10/76 | Categ 5/30 | Probl 5/12 | Repai 0/6 | Cost 0/14 | Clean 0/6 | Brand 0/8 | chat 1/22 | perp 8/22 | gemi 1/12 | aio 0/12
+Two Sons           share  12%  named 15/76 | Categ 6/30 | Probl 3/12 | Repai 2/6 | Cost 3/14 | Clean 0/6 | Brand 1/8 | chat 3/22 | perp 10/22 | gemi 0/12 | aio 1/12
+Texas Turf Pros    share   6%  named 9/76 | Categ 5/30 | Probl 3/12 | Repai 0/6 | Cost 0/14 | Clean 0/6 | Brand 1/8 | chat 0/22 | perp 2/22 | gemi 5/12 | aio 1/12
+
+per question, Clean Green Turf state by engine/run:
+Q1 Category aio1:A chat1:A chat2:A gemi1:A perp1:A perp2:A
+Q2 Category aio1:A chat1:A chat2:A gemi1:A perp1:A perp2:A
+Q3 Category aio1:A chat1:A chat2:M gemi1:A perp1:A perp2:A
+Q8 Category aio1:A chat1:A chat2:A gemi1:A perp1:A perp2:A
+R1 Category aio1:A chat1:A chat2:A gemi1:A perp1:A perp2:A
+Q4 Problem aio1:A chat1:A chat2:A gemi1:A perp1:A perp2:A
+Q5 Problem aio1:A chat1:A chat2:C gemi1:A perp1:A perp2:A
+Q9 Repair aio1:A chat1:C chat2:C gemi1:M perp1:A perp2:A
+Q6 Cost aio1:A chat1:C chat2:C gemi1:A perp1:A perp2:A
+Q7 Cost aio1:A chat1:A gemi1:A perp1:A
+R2 Cost aio1:A chat1:C gemi1:A perp1:A
+Q10 Cleaning aio1:M chat1:M chat2:M gemi1:M perp1:A perp2:A
+Q11 Brand aio1:C chat1:C gemi1:M perp1:M
+Q12 Brand aio1:A chat1:M gemi1:A perp1:M
+
+empty answers (no business named):
+  run1 aio Q1
+  run1 aio Q2
+  run1 aio Q7
+  run1 aio R1
+  run1 aio R2
+  run1 chatgpt Q7
+  run1 chatgpt R1
+  run1 gemini Q6
+  run1 gemini Q7
+  run1 gemini R2
+  run1 perplexity Q7
+  run1 perplexity R2

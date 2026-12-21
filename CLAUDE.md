@@ -586,6 +586,17 @@ Phase 1 (preserve) is largely built and passing local smoke tests:
   neutral question about cleangreenturf.com. GA4 `ask_ai_click` event.
   See `docs/audit-findings.md` "Ask AI about Clean Green Turf".
 
+- **AI search visibility audit (Dec 21)**: live answers from ChatGPT,
+  Perplexity, Gemini and Google AI (McKinney) captured via treg for 14
+  install/repair/cleaning questions plus 2 brand probes. Named in 1 of 30
+  category install answers; first pick for turf repair on ChatGPT; cost
+  answers already quote `/turf-installation/mckinney`. Three engines place
+  the business in California (from `/brentwood-ca-turf-cleaning` and stale
+  cached titles), Google AI adds Austin (from `/texas-service-areas`) and
+  "open 24 hours" (Google profile). Nothing on the site was changed; the
+  CA/Austin pages need an owner decision. See `docs/ai-search/` (audit,
+  notes with the frozen monitor baseline, re-run scripts).
+
 **Not done yet:**
 - **Scheduler follow-ups**: (1) Twilio credentials added to `.env` by the
   owner — not yet verified with a real live send (see "Scheduler reminder
