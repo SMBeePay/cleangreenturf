@@ -5,7 +5,6 @@
     <h2>Popular pages</h2>
     <ul>
         <li><a href="/texas-service-areas">Texas Service Areas</a></li>
-        <li><a href="/ca-turf-cleaning-service-areas">California Service Areas</a></li>
         <li><a href="/about">About Us</a></li>
         <li><a href="/contact">Contact Us</a></li>
     </ul>

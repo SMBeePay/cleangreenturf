@@ -596,6 +596,12 @@ Phase 1 (preserve) is largely built and passing local smoke tests:
   "open 24 hours" (Google profile). Nothing on the site was changed; the
   CA/Austin pages need an owner decision. See `docs/ai-search/` (audit,
   notes with the frozen monitor baseline, re-run scripts).
+- **DFW-only cleanup (Dec 22)**: removed Austin from `/texas-service-areas`,
+  the CA link from the 404 page, and the unused Austin list from config.
+  California pages kept as-is (owner); `/austin-tx` pending owner decision.
+  Google profile found with wrong hours (closed Thu/Fri, 24h otherwise) and
+  "Lawn care service" category. See `docs/audit-findings.md` "DFW-only
+  location signals cleanup".
 
 **Not done yet:**
 - **Scheduler follow-ups**: (1) Twilio credentials added to `.env` by the

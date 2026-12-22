@@ -2280,3 +2280,34 @@ icons), each with a `title` tooltip and an `aria-label`. SVGs come from the
 MIT-licensed `@lobehub/icons-static-svg` package, saved in
 `assets/images/ai-logos/` and inlined by the footer. Google AI uses the
 Gemini sparkle.
+
+## DFW-only location signals cleanup (Dec 22)
+
+Follow-up to the AI search audit (`docs/ai-search/audit-2026-12-21.md`), where
+three AI engines placed the business in California and Google's AI added Austin.
+Owner instruction: leave the California pages as they are, otherwise stop
+signalling anywhere but DFW.
+
+- `/texas-service-areas`: removed the Austin city list (plain text, no links),
+  the "Local Austin Service" bullet, the "service center in Austin Texas"
+  sentence and "and Austin" from two lines (one H3, one paragraph). Also moved the orphaned
+  "Dallas Fort-Worth" H4 above the DFW city list it labels (it sat below it).
+  H1, title, description, canonical and every internal link unchanged.
+- `templates/404.php`: dropped the "California Service Areas" popular-pages link.
+- `config/business-info.php`: removed the unused `service_areas['austin']` list
+  (nothing read it). The `regions['ca']` block stays, since it belongs with the
+  California pages being kept.
+- Left alone on purpose: the 10 CA city pages and `/ca-turf-cleaning-service-areas`
+  (owner said keep), and `/austin-tx`, which is a page/URL decision under
+  requirement #33 and needs an owner call.
+
+Off-site, checked via treg: the Google Business Profile shows "Open 24 hours"
+Sat-Wed and **Closed Thursday and Friday**, with primary category "Lawn care
+service". The Facebook page Google's AI cited for "What is Clean Green Turf in
+McKinney" (facebook.com/416884731841833) is an unofficial place page titled
+**CitiTurf**, not Clean Green Turf's own page (61551839379497). All three are
+owner-side fixes.
+
+Verified locally: every sitemap route 200 with one H1; no Austin, California,
+Brentwood or Bay Area text on any page except the kept CA pages and `/austin-tx`;
+`/llms.txt` clean.
