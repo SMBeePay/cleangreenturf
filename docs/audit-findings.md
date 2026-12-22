@@ -2298,8 +2298,8 @@ signalling anywhere but DFW.
   (nothing read it). The `regions['ca']` block stays, since it belongs with the
   California pages being kept.
 - Left alone on purpose: the 10 CA city pages and `/ca-turf-cleaning-service-areas`
-  (owner said keep), and `/austin-tx`, which is a page/URL decision under
-  requirement #33 and needs an owner call.
+  (owner said keep), and `/austin-tx`. A redirect to `/texas-service-areas` was
+  offered (requirement #33); the owner decided to keep the page live as-is.
 
 Off-site, checked via treg: the Google Business Profile shows "Open 24 hours"
 Sat-Wed and **Closed Thursday and Friday**, with primary category "Lawn care

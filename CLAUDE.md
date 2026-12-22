@@ -598,7 +598,7 @@ Phase 1 (preserve) is largely built and passing local smoke tests:
   notes with the frozen monitor baseline, re-run scripts).
 - **DFW-only cleanup (Dec 22)**: removed Austin from `/texas-service-areas`,
   the CA link from the 404 page, and the unused Austin list from config.
-  California pages kept as-is (owner); `/austin-tx` pending owner decision.
+  California pages and `/austin-tx` kept as-is (owner decision).
   Google profile found with wrong hours (closed Thu/Fri, 24h otherwise) and
   "Lawn care service" category. See `docs/audit-findings.md` "DFW-only
   location signals cleanup".
